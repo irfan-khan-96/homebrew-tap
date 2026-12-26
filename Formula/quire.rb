@@ -2,28 +2,28 @@
 class Quire < Formula
   desc "Cargo-like build tool and package manager for LaTeX"
   homepage "https://irfan-khan-96.github.io/quire/"
-  version "0.1.5"
+  version "0.1.6"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.5/quire-aarch64-apple-darwin.tar.gz"
-      sha256 "41ee5dc82914cddb3df4bfc30a4e81aff2e66360e3e22fb9f3765ba85894654c"
+      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.6/quire-aarch64-apple-darwin.tar.gz"
+      sha256 "731aaf794d4ffe5388f2a57ff3cff0ba4bb9e3cdcfd4c353860868a6bb1c2011"
     end
     on_intel do
-      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.5/quire-x86_64-apple-darwin.tar.gz"
-      sha256 "274b673405be0a0363be48b37d6aec861762f1d761d0d0560cf0324f6c52d0fe"
+      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.6/quire-x86_64-apple-darwin.tar.gz"
+      sha256 "50bbd0a674fb23dfd5b6fb8da87dddc816e31e9021c1758f76256157569c2fad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.5/quire-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1100c481e3ccff40f4a73816b49bf3cd98426dc6fd9c6f580c474822bec839fe"
+      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.6/quire-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7ef06b6bac55851f2e5936b6d77a78325017830e09ed7279a32f630c6757395b"
     end
     on_intel do
-      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.5/quire-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b7d946074ae1da89de3d8f93abfcc0fcb9298f07cfa45ca4094642d7ac8c4b64"
+      url "https://github.com/irfan-khan-96/quire/releases/download/v0.1.6/quire-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8da7e33b775bc8b9935cfe3f833d65a69e33a5d04fbbe11ddd6fdeb26aec8aa2"
     end
   end
 
